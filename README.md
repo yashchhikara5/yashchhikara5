@@ -2,11 +2,11 @@
 
 Backend engineer building reliable distributed systems with **C#/.NET, AWS, and Kubernetes**.
 
-I work on **Cappitech at S&P Global Market Intelligence**, where our reconciliation platform processes large regulatory-reporting files for global financial institutions across EU, US, Singapore, and Japan environments. My work focuses on performance at scale, effectively-once processing, and production reliability.
+I work on **Cappitech at S&P Global Market Intelligence**, a regulatory-reporting platform with 650+ capital-markets clients and >10% of EU trading volume. Our reconciliation platform processes large regulatory-reporting files across EU, US, Singapore, and Japan environments. My work focuses on performance at scale, effectively-once processing, and production reliability.
 
 ### Highlights
 
-- Cut processing of a **1.4 GB consolidated reconciliation file from 7h 21m to 2h 11m (~70%)** by diagnosing the write path with per-phase timing and fixing it with streaming, buffered writes, and bounded batching.
+- Performance at production scale: production consolidated archives reach **~8 GB zipped**. On a **1.4 GB test archive**, diagnosed the write path with per-phase timing logs (320–336s per 25,000-item batch vs ~2s database phase) and cut end-to-end processing from **7h 21m to 2h 11m (~70%)** with streaming, buffered writes, and bounded batching; fixed zip handling above 2 GB.
 - Built a **MySQL/Dapper distributed lock** — insert-based acquire, heartbeat with conditional takeover, and instance-scoped release — to provide effectively-once processing over SQS at-least-once delivery.
 - Led an **event-driven Notification Service** as primary author, covering data-driven subscriptions, event/delivery ledgers, lease-based dispatch, outbox relay, DLQ handling, Helm deployment, and runbooks.
 - Contribute across Scheduler, Delivery, API, and Notification services, with GitHub Actions CI/CD, SonarQube/Mend/Fortify quality gates, and Kubernetes/Helm releases.
