@@ -1,38 +1,35 @@
-![MasterHead](https://i.postimg.cc/yYr400Bw/ezgif-com-gif-maker.gif)
-<h1 align="center">Hi 👋, I'm Yash Chhikara</h1>
-<h3 align="center">I am full stack dev looking to solve real world problems. I have a passion for learning and sharing my knowledge with others as publicly as possible. Feel free to reach out in case you want to just get in touch also.</h3>
-<img align="right" alt="Coding" width="400" src="https://www.lambdatest.com/resources/images/news24.gif">
+# Yash Chhikara
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yashchhikara5&label=Profile%20views&color=0e75b6&style=flat" alt="yashchhikara5" /> </p>
+Backend engineer building reliable distributed systems with **C#/.NET, AWS, and Kubernetes**.
 
-- 🌱 I’m currently learning **React Native**
+I work on **Cappitech at S&P Global Market Intelligence**, where our reconciliation platform processes large regulatory-reporting files for global financial institutions across EU, US, Singapore, and Japan environments. My work focuses on performance at scale, effectively-once processing, and production reliability.
 
-- 💬 Ask me about **Android, MERN**
+### Highlights
 
-- 📫 How to reach me **yashchhikara5@gmail.com**
+- Cut processing of a **1.4 GB consolidated reconciliation file from 7h 21m to 2h 11m (~70%)** by diagnosing the write path with per-phase timing and fixing it with streaming, buffered writes, and bounded batching.
+- Built a **MySQL/Dapper distributed lock** — insert-based acquire, heartbeat with conditional takeover, and instance-scoped release — to provide effectively-once processing over SQS at-least-once delivery.
+- Led an **event-driven Notification Service** as primary author, covering data-driven subscriptions, event/delivery ledgers, lease-based dispatch, outbox relay, DLQ handling, Helm deployment, and runbooks.
+- Contribute across Scheduler, Delivery, API, and Notification services, with GitHub Actions CI/CD, SonarQube/Mend/Fortify quality gates, and Kubernetes/Helm releases.
 
-- ⚡ Fun fact **I love Anime**
+### Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yash chhikara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yash chhikara" height="30" width="40" /></a>
-<a href="https://instagram.com/yash_chhikara.19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yash_chhikara.19" height="30" width="40" /></a>
-</p>
+**Backend:** C#, .NET 8/.NET 10, ASP.NET Core, REST APIs, async/await, concurrency, LINQ, MediatR, Dapper, Polly, JWT, FluentValidation
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**Distributed systems:** Event-driven architecture, idempotency, distributed locking, retries, DLQs, outbox pattern, state machines, batch processing
 
-## My Hacktoberfest Badges
-[![@yashchhikara5's Holopin board](https://holopin.me/yashchhikara5)](https://holopin.io/@yashchhikara5)
+**Data:** MySQL, PostgreSQL, schema design, query optimisation, partition pruning, streaming / buffered I/O
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+**Cloud & platform:** AWS (S3, SQS FIFO, Lambda, EventBridge, Amazon MQ, CloudWatch), Docker, Kubernetes, Helm, GitHub Actions
 
-## Contributions
-![snake gif](https://github.com/jessej-samuel/jessej-samuel/blob/output/github-contribution-grid-snake.gif)
+**Quality:** NUnit, MSTest, Moq, SonarQube, NLog, health probes, runbooks
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yashchhikara5&show_icons=true&locale=en&layout=compact" alt="yashchhikara5" /></p>
+### Featured work
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yashchhikara5&show_icons=true&locale=en" alt="yashchhikara5" /></p>
+- **[strava-sync](https://github.com/yashchhikara5/strava-sync)** — .NET 10 Lambda service that syncs Strava activity totals to my portfolio, using SQS with DLQ handling, DynamoDB, SSM, S3, and Terraform.
+- **[fraud-risk-project](https://github.com/yashchhikara5/fraud-risk-project)** — End-to-end card-fraud scoring with 40+ device, velocity, and email-domain features, LightGBM, Isolation Forest, SHAP explanations, and a FastAPI service.
+- **[graph-fraud-project](https://github.com/yashchhikara5/graph-fraud-project)** — Entity-graph fraud detection that surfaces fraud rings; graph features raised AUC from 0.911 to 0.937.
+- **[yash-portfolio](https://github.com/yashchhikara5/yash-portfolio)** — My portfolio site.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yashchhikara5&" alt="yashchhikara5" /></p>
+### Connect
+
+[Website](https://yashchhikara.com) · [LinkedIn](https://www.linkedin.com/in/yashchhikara) · [work@yashchhikara.com](mailto:work@yashchhikara.com)
